@@ -3,7 +3,7 @@
 
 package:
   name: r-rsvd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 975d0a33073b7eb865c36044c3414e4eb6bb61ee63064784657169c5fa5a2229
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
